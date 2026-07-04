@@ -1,0 +1,6 @@
+{
+  "name": "Task Scheduler",
+  "description": "A collaborative task scheduler for teams with progress tracking and reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
